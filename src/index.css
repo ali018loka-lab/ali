@@ -1,0 +1,103 @@
+@import "tailwindcss";
+
+@layer base {
+  :root {
+    --bg-obsidian: #090A0F;
+    --bg-surface: #12151E;
+    --bg-elevated: #181C28;
+    --accent-gold: #D4AF37;
+    --accent-gold-bright: #F5C451;
+    --accent-crimson: #DC143C;
+    --text-primary: #F4F1EA;
+    --text-muted: #94A3B8;
+  }
+
+  html {
+    font-family: 'Cairo', system-ui, -apple-system, sans-serif;
+    background-color: #090A0F;
+    color: #F4F1EA;
+    scroll-behavior: smooth;
+  }
+
+  .font-display {
+    font-family: 'Chakra Petch', 'Cairo', sans-serif;
+  }
+
+  .font-num {
+    font-family: 'Chakra Petch', 'JetBrains Mono', monospace;
+    font-variant-numeric: tabular-nums;
+  }
+}
+
+/* Luxury Stadium Atmospheric Canvas */
+.stadium-backdrop {
+  background-color: #090A0F;
+  background-image:
+    radial-gradient(ellipse 80% 50% at 50% -10%, rgba(212, 175, 55, 0.14) 0%, transparent 60%),
+    radial-gradient(ellipse 60% 45% at 15% 100%, rgba(220, 20, 60, 0.11) 0%, transparent 55%),
+    radial-gradient(ellipse 50% 40% at 85% 90%, rgba(212, 175, 55, 0.06) 0%, transparent 55%);
+}
+
+/* Glassmorphism Panel */
+.glass-panel {
+  background: linear-gradient(180deg, rgba(22, 26, 38, 0.86) 0%, rgba(15, 18, 26, 0.92) 100%);
+  backdrop-filter: blur(16px);
+  -webkit-backdrop-filter: blur(16px);
+  border: 1px solid rgba(255, 255, 255, 0.08);
+}
+
+.glass-panel-gold {
+  background: linear-gradient(180deg, rgba(26, 23, 18, 0.88) 0%, rgba(15, 16, 22, 0.94) 100%);
+  backdrop-filter: blur(16px);
+  -webkit-backdrop-filter: blur(16px);
+  border: 1px solid rgba(212, 175, 55, 0.28);
+}
+
+.glass-panel-crimson {
+  background: linear-gradient(180deg, rgba(28, 17, 22, 0.88) 0%, rgba(15, 16, 22, 0.94) 100%);
+  backdrop-filter: blur(16px);
+  -webkit-backdrop-filter: blur(16px);
+  border: 1px solid rgba(220, 20, 60, 0.30);
+}
+
+/* EA FC Gold Card Gradient */
+.fc-card-gold {
+  background: linear-gradient(155deg, #2A2312 0%, #19150C 48%, #3B2E12 100%);
+  border: 1px solid rgba(245, 196, 81, 0.45);
+}
+
+.fc-card-elite {
+  background: linear-gradient(155deg, #2C1219 0%, #141218 52%, #3D2B10 100%);
+  border: 1px solid rgba(245, 196, 81, 0.65);
+}
+
+.fc-card-silver {
+  background: linear-gradient(155deg, #1E222D 0%, #13161E 52%, #2B3140 100%);
+  border: 1px solid rgba(148, 163, 184, 0.35);
+}
+
+/* Custom sleek scrollbar */
+::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+
+::-webkit-scrollbar-track {
+  background: #090A0F;
+}
+
+::-webkit-scrollbar-thumb {
+  background: rgba(212, 175, 55, 0.25);
+  border-radius: 3px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: rgba(212, 175, 55, 0.45);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after {
+    animation-duration: 0.01ms !important;
+    transition-duration: 0.01ms !important;
+  }
+}

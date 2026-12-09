@@ -1,0 +1,6 @@
+{
+  "name": "MANAGER BATTLE",
+  "description": "لعبة إدارة كرة القدم المتكاملة بأسلوب EA FC 27 - مهنة مدرب أوفلاين والكأس الجماعية أونلاين عبر 30 دورياً عالمياً وعربياً.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
